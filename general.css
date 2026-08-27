@@ -1,49 +1,58 @@
 * {
     margin: 0px;
     padding: 0px;
-    font-family: playwrite de grund;
-    /* fonts taken : open sans , playfair display , roboto mono , jersey 10 charted , geomini, arimo,Quintessential, roboto slab,playwrite de grund   */
     font-size: 30px;
+    font-family: playwrite de grund;
+    /* fonts taken from googlefonts :) : playfair display,Quintessential, playwrite de grund   */
 }
 
 :root {
-    --background-color: #00bfff;
-    --secondary-color: #74ff8d;
-    --tertiary-color: #6ddaff;
-    --quaternary-color: #20c7ff;
-    --fifth-color: #ffbe32;
+    --background-color: rgb(44, 202, 255);
+    --color1: #83ff75;
+    --color1light1: #c7ffc1;
+    --color1light2: #f1fff0;
+    --color2: #78d6ffb6;
+    --color2light: #48c5fa6a;
+    --color3: #fdba33;
 
     --page-1-background-color: #6ddaff;
     --page-2-background-color: #74ff8d;
     --page-3-background-color: #ffc45d;
     --page-4-background-color: #be88ff;
     --page-5-background-color: #ff8b8b;
-    --page-padding: 0px;
 
+    --page-padding: 0px;
 }
 
 body {
     background-color: var(--background-color);
+    padding: 20px;
+    background-image: url(bank/background.png);
+    background-size: 100%;
 }
 
 .page {
-    /* width: 100vw; */
-    height: 100vh;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: var(--page-padding);
-    word-wrap: wrap;
+    margin-top: 50px;
 
 }
 
-.heading{
-    
+.heading {
+    text-shadow: 0px 0px 30px rgb(7, 197, 255);
+    font-weight: bold;
+    font-size: clamp(30px, 3.55vw, 40px);
+    margin-top: 70px;
+    margin-bottom: 20px;
+    text-align: center;
 }
 
-
-img {
-    width: 30px;
-    border-radius: 5px;
+hr.full-width-line {
+    width: 100%;
+    border: 0;
+    border-top: 5px solid rgb(99, 162, 255);
+    margin: 40px 0;
 }

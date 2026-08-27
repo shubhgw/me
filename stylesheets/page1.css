@@ -1,75 +1,108 @@
 .page1 {
-    background-color: var(--page-1-background-color);
-    flex-direction: column;
 }
 
-.name{
-    font-family: 'playfair display';
-    font-size: clamp(50px,10vw,150px);
+.shubhsphoto {
+    width: clamp(150px, 250px, 300px);
+    border: 3px solid rgb(187, 187, 255);
+    border-radius: 500px;
+    transition: all 0.5s;
+}
+
+.shubhsphoto:hover {
+    box-shadow: 5px 5px 90px rgb(25, 71, 255);
+}
+
+.hiiandname {
+    font-family: 'playwrite de grund';
+    font-size: 30px;
+    text-align: center;
+    transition: all 0.5s;
+    text-shadow: 0px 0px 30px rgb(7, 197, 255);
+}
+.hiiandname:hover{
+    text-shadow: 0px 0px 150px rgb(7, 197, 255);
+
+}
+
+.myname {
+    font-family: 'Quintessential';
+    font-size: clamp(50px, 10vw, 70px);
     font-weight: bold;
 }
 
-.experties-photo-languages-div{
-    display: flex;
-    flex-direction: row;
-    column-gap: 20px;
+.mainskills .skills-icon {
+    width: 40px;
+}
+.secskills .skills-icon {
+    width: 30px;
 }
 
-.experties-div,
-.languages-div{
+.skills-div,
+.mainskills-div,
+.secskills-div {
     display: flex;
-    flex-direction: column;
-    text-align: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: normal;
 }
 
-
-.experties,
-.languages{
-    background-color: var(--secondary-color);
+.mainskills,
+.secskills {
     margin: 10px;
     padding: 5px 25px;
     border-radius: 10px;
     border: 2px solid black;
     box-shadow: 5px 5px 0px black;
     transition: all 0.2s;
+    display: flex;
+    column-gap: 10px;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
 }
 
-.photo{
-    width: 20vw;
-    border-radius: 10px;
-    border: 2px solid black;
-    box-shadow: 5px 5px 0px black;
-    transition: box-shadow 1s;
-    
+.mainskills {
+    background-color: var(--color1);
+    font-size: clamp(25px, 1.6vw, 30px);
 }
 
-.photo:hover{
-    box-shadow: 5px 5px 70px rgb(25, 71, 255);
+.secskills {
+    background-color: var(--color1light2);
+    font-size: clamp(20px, 1.3vw, 30px);
 }
 
-.experties:hover,
-.languages:hover{
+.mainskills:hover,
+.secskills:hover {
     scale: 1.05;
 }
 
-.page1 .experties-photo-languages-div span{
-    display: flex;
-    justify-content: left;
-    align-items: center;
-    gap: 15px;
-    font-weight: bold;
-    
+.mainskills:nth-child(3),
+.mainskills:nth-child(4) {
+    background-color: var(--color1light1);
 }
-/* 
-.page1 .experties-photo-languages-div .experties img{
-    box-shadow: 0px 0px 2px rgb(0, 0, 0);
-    padding: 5px;
-    margin: 5px;
-} */
 
-/* @media screen and (max-width:800px) {
-    .experties-photo-languages-div{
-        flex-direction: column;
+.mainskills:nth-child(4) img {
+    border-radius: 10px;
+}
+
+@media only screen and (max-width:490px) {
+    .mainskills {
+        font-size: 4.55vw;
     }
     
-} */
+    .secskills {
+        font-size: 4.5vw;
+        margin: 10px 7px;
+    }
+}
+
+@media only screen and (min-width:1000px) {
+    .skills-div {
+        width: 70vw;
+    }
+
+    .secskills-div {
+        width: 50vw;
+    }
+}

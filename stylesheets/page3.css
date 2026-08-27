@@ -1,22 +1,14 @@
-.page3 {
-    background-color: var(--page-3-background-color);
-    flex-direction: row;
-}
+.page3 {}
 
-.timeline-heading,
-.social-heading {
-    font-weight: bold;
-    font-size: 3.3vw;
-    margin-bottom: 20px;
+.timeline-heading {
+    margin-top: 10px;
 }
 
 .timeline,
 .social {
-    background-color: var(--tertiary-color);
-    width: 40vw;
-    height: 80vh;
+    background-color: var(--color2light);
     margin: 10px;
-    padding: 20px;
+    padding: 20px 40px;
     border-radius: 10px;
     border: 2px solid black;
     box-shadow: 5px 5px 0px black;
@@ -24,6 +16,7 @@
     flex-direction: column;
     justify-content: top;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 .timeline {
@@ -31,17 +24,23 @@
     align-items: normal;
 }
 
-.timeline .timeline-heading {
-    align-self: center;
+.year {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.year-icon {
+    width: 40px;
+    padding: 15px;
+    background-color: var(--secondary-color);
 }
 
 .timeline .edu p, span {
-    font-size: 25px;
+    font-size: clamp(28px, 1.6vw, 30px);
+    text-align: center;
 }
 
-.timeline span {
-    font-weight: bold;
-}
 
 .edu1,
 .edu2,
@@ -55,37 +54,70 @@
     margin-bottom: 10px;
 }
 
+
+.social-heading {
+    margin-top: 50px;
+}
+
+.social {
+    flex-direction: row;
+    justify-content: center;
+    width: 60vw;
+    align-items: normal;
+    padding: 10px 20px;
+}
+
 .social-button {
     display: flex;
-    font-display: row;
-    justify-content: left;
+    justify-content: center;
     align-items: center;
     background-color: var(--secondary-color);
     padding: 10px 20px;
     border: 2px solid black;
     border-radius: 10px;
     box-shadow: 5px 5px 0px black;
-    margin-bottom: 20px;
-    column-gap: 25px;
-    width: 55%;
+    margin: 10px 10px;
+    column-gap: 20px;
     transition: all 0.2s;
-    font-size: 30px;
     color: black;
     text-decoration: none;
-
+    font-size: clamp(25px, 2vw, 28px);
+    
 }
 
 .social-button img {
-    width: 50px;
-
+    width: 40px;
+    
 }
 
 .social-button:hover {
     scale: 1.06;
-    background-color: var(--fifth-color);
+    background-color: var(--color3);
+    font-weight: bold;
 }
 
 .edu:hover {
     scale: 1.04;
-    /* background-color: var(--info-secondary-background-color); */
+    background-color: var(--color2);
+    font-weight: bold;
+}
+
+@media only screen and (max-width: 680px) {
+    .timeline .edu p, span {
+        font-size: 4.5vw;
+    }
+
+    .timeline {
+        padding: 10px 15px;
+        margin: 0px;
+        row-gap: 10px;
+    }
+
+    .social {
+        padding: 10px 20px;
+
+    }
+    .social-button{
+        width:90%
+    }
 }

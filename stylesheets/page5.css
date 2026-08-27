@@ -1,12 +1,10 @@
 .page5 {
-    background-color: var(--page-5-background-color);
     flex-direction: column;
+    margin-bottom: 50px;
 }
 
-.thanks-heading {
-    font-weight: bold;
-    font-size: 3.5vw;
-    margin-bottom: 20px;
+.thanks-heading{
+    margin: 10px 20px;
 }
 
 .extra-links-div{
@@ -20,20 +18,20 @@
     transition: scale 0.2s;
     color: black;
     text-decoration: none;
-    background-color: var(--secondary-color);
-    padding: 10px 40px;
+    background-color: var(--color2light);
+    padding: 10px 25px;
     border-radius: 10px;
     border: 2px solid black;
     box-shadow: 5px 5px 0px black;
-    font-size: 1.9vw;
+    font-size: clamp(25px, 2vw, 28px);
     display: flex;
     align-items: center;
-    column-gap: 20px;
+    column-gap: 15px;
 }
 
 .extra-links:hover{
     scale: 1.05;
-    background-color: var(--tertiary-color);
+    background-color: var(--color3);
 
 }
 
