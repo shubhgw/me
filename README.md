@@ -21,3 +21,23 @@
 ## 📍I'm currently at WCE-IT dep. [ Walchand College of Engineering , Sangali ] pursueing B.Tech Degree in Information Technology .
 
 ### 🙌 Thanks for the Visit , Please give your feedback in Show interest section !
+
+<pre>
+Directory structure:
+└── shubhgw-portfolioshubhgw/
+    ├── README.md
+    ├── index.html
+    ├── general.css
+    ├── stylesheets/
+    │   ├── page1.css
+    │   ├── page2.css
+    │   ├── page3.css
+    │   ├── page4.css
+    │   └── page5.css
+    ├── bank/
+    │   └── all images
+    └── .github/
+        └── workflows/
+            └── static.yml
+
+</pre>
