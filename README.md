@@ -1,12 +1,10 @@
-> ### Try to open in laptop if possible 😌
 
-#### 🌐 The site is not mobile compatible currently but in some days I will make it compatible !
 
 # 🙏 Welcome to the README file of **shubhgw**'s <a href="https://shubhgw.github.io/portfolioshubhgw">PORTFOLIO</a> 👈
 
-### <a href="https://shubhgw.github.io/portfolioshubhgw"> 🌐 Portfolio site : https://shubhgw.github.io/portfolioshubhgw </a>
+### <a href="https://shubhgw.github.io/portfolioshubhgw"> 🌐 Portfolio site : https://shubhgw.github.io/me</a>
 
-#### 🎨 I kept it simple in Neo-Brutalism Theme to Improve the Readability & Ease of access, I could have Add too many effects & Animations but I didn't because ......iykyk😁
+#### 🎨 I kept it simple in Neo-Brutalism Theme to Improve the Readability & Ease of access, I could have Add too many effects & Animations but I didn't because ......iykyk😁 
 
 ## ✅ Page 1 : About me
 
